@@ -1,0 +1,32 @@
+// Public feeds only. No API keys and no private mailboxes.
+export const sources = [
+  { id: "openai", name: "OpenAI", url: "https://openai.com/news/rss.xml", category: "product", maxItems: 12 },
+  { id: "deepmind", name: "Google DeepMind", url: "https://deepmind.google/blog/rss.xml", category: "research", maxItems: 10 },
+  { id: "google-ai", name: "Google AI", url: "https://blog.google/innovation-and-ai/technology/ai/rss/", category: "product", maxItems: 10 },
+  { id: "huggingface", name: "Hugging Face", url: "https://huggingface.co/blog/feed.xml", category: "devtools", maxItems: 12 },
+  { id: "aws", name: "AWS ML", url: "https://aws.amazon.com/blogs/machine-learning/feed/", category: "devtools", maxItems: 8 },
+  { id: "techcrunch", name: "TechCrunch", url: "https://techcrunch.com/category/artificial-intelligence/feed/", category: "industry", maxItems: 12 },
+  { id: "verge", name: "The Verge", url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", category: "industry", maxItems: 12 },
+  { id: "ars", name: "Ars Technica", url: "https://arstechnica.com/ai/feed/", category: "industry", maxItems: 8 },
+  { id: "mit", name: "MIT Technology Review", url: "https://www.technologyreview.com/topic/artificial-intelligence/feed", category: "research", maxItems: 8 },
+  { id: "simon", name: "Simon Willison", url: "https://simonwillison.net/atom/everything/", category: "devtools", aiFilter: true, maxItems: 8 },
+  { id: "aitimes", name: "AI타임스", url: "https://www.aitimes.com/rss/allArticle.xml", category: "korea", maxItems: 15 },
+  { id: "aitimes-kr", name: "인공지능신문", url: "https://www.aitimes.kr/rss/allArticle.xml", category: "korea", maxItems: 10 },
+  {
+    id: "yt-fireship",
+    name: "Fireship",
+    url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA",
+    category: "video",
+    kind: "video",
+    aiFilter: true,
+    maxItems: 8,
+  },
+  {
+    id: "yt-two-minute-papers",
+    name: "Two Minute Papers",
+    url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg",
+    category: "video",
+    kind: "video",
+    maxItems: 8,
+  },
+];

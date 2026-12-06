@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#e7edf8" />
+  <meta name="description" content="Six lanes of AI headlines, refreshed from public feeds. 제목만 모으는 AI 트렌드." />
+  <title>AI 트렌드</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/app.css" />
+</head>
+<body>
+  <div class="blob blob-a" aria-hidden="true"></div>
+  <div class="blob blob-b" aria-hidden="true"></div>
+  <div class="blob blob-c" aria-hidden="true"></div>
+  <main class="app">
+    <header class="masthead">
+      <div class="heading">
+        <p class="eyebrow">AI 트렌드</p>
+        <h1>
+          <button id="choose-date" class="date-title" aria-haspopup="dialog">
+            <span id="date-title">오늘의 AI 소식</span>
+            <span class="date-chevron" aria-hidden="true">⌄</span>
+          </button>
+        </h1>
+      </div>
+      <div class="actions">
+        <button id="previous" class="icon-button" aria-label="이전 날">‹</button>
+        <button id="next" class="icon-button" aria-label="다음 날">›</button>
+        <button id="refresh" class="icon-button" aria-label="목록 새로고침">↻</button>
+      </div>
+    </header>
+    <nav id="categories" class="chips" aria-label="소식 카테고리"></nav>
+    <div class="list-meta">
+      <span id="count" role="status">소식을 불러오는 중…</span>
+      <span id="updated">매일 07:00 갱신</span>
+    </div>
+    <p id="notice" class="notice" hidden></p>
+    <section id="items" class="items" aria-label="AI 소식 목록" aria-busy="true"></section>
+    <button id="load-more" class="load-more" hidden>소식 더 보기</button>
+    <footer>
+      <p>제목만 모읍니다. 요약은 만들지 않아요.</p>
+      <span>원문은 새 탭 · 한국 시간</span>
+    </footer>
+  </main>
+  <dialog id="date-dialog" aria-labelledby="date-dialog-title">
+    <div class="dialog-heading">
+      <h2 id="date-dialog-title">날짜 선택</h2>
+      <button id="close-date" class="text-button" type="button">닫기</button>
+    </div>
+    <div id="date-options"></div>
+  </dialog>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

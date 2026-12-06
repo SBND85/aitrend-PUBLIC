@@ -1,0 +1,18 @@
+{
+  "name": "aitrend",
+  "version": "1.0.0",
+  "description": "A small AI trend reader. Six categories, titles only, public feeds.",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "dev": "node src/server.mjs",
+    "collect": "node src/collect.mjs",
+    "sample": "node scripts/build-sample.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
